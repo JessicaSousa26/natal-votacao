@@ -1,10 +1,10 @@
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+// Copie/cole sua config real aqui (Firebase Console → Configurações do app Web)
 const firebaseConfig = {
-  apiKey: "AIzaSyCdtggNUDDXveylACypAvC-wHeozcTQk1k",
-  authDomain: "natal-votacao-vercel.firebaseapp.com",
-  projectId: "natal-votacao-vercel",
-  storageBucket: "natal-votacao-vercel.firebasestorage.app",
-  messagingSenderId: "316889485813",
-  appId: "1:316889485813:web:d721f454531c883ff350bc",
-  measurementId: "G-86722WB748"
+  apiKey: "SUA_API_KEY",
+  authDomain: "SEU_PROJETO.firebaseapp.com",
+  projectId: "SEU_PROJETO",
+  storageBucket: "SEU_PROJETO.appspot.com",
+  messagingSenderId: "SENDER_ID",
+  appId: "APP_ID"
 };
+firebase.initializeApp(firebaseConfig);
